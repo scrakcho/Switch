@@ -1,0 +1,2 @@
+# Switch
+Curiosities about Switch 
